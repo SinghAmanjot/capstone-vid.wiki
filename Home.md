@@ -1,0 +1,1 @@
+This repository contains capstone project of Amanjot Singh.
